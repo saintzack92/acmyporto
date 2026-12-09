@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import { candidateProfileData } from "../data/portfolioData";
 
 export type ThemeMode = "dark" | "light" | "sunset";
 

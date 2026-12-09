@@ -2,38 +2,20 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Abdullah Chaniago | Senior QA Automation Architect",
-  description:
-    "Portfolio of Abdullah Chaniago, a Senior QA and Test Automation Architect specializing in CI/CD, Playwright, Appium, performance engineering, and full-stack systems.",
-  keywords: [
-    "Abdullah Chaniago",
-    "Senior QA Automation Architect",
-    "Test Automation Architect",
-    "QA Engineer Indonesia",
-    "TestOps",
-    "CI/CD Pipeline",
-    "Azure DevOps",
-    "Jenkins",
-    "Playwright",
-    "Appium",
-    "WebdriverIO",
-    "NestJS",
-    "Next.js",
-  ],
-  authors: [{ name: "Abdullah Chaniago" }],
-  creator: "Abdullah Chaniago",
-  applicationName: "Abdullah Chaniago Portfolio",
-  category: "technology",
+  title: "Private Engineering Dossier",
+  description: "Private portfolio accessible via direct invitation link.",
   robots: {
-    index: true,
-    follow: true,
-  },
-  openGraph: {
-    type: "website",
-    title: "Abdullah Chaniago | Senior QA Automation Architect",
-    description:
-      "Senior QA and Test Automation Architect specializing in CI/CD, browser and mobile automation, performance engineering, and full-stack systems.",
-    siteName: "Abdullah Chaniago Portfolio",
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: {
+      index: false,
+      follow: false,
+      noimageindex: true,
+      "max-video-preview": -1,
+      "max-image-preview": "none",
+      "max-snippet": -1,
+    },
   },
 };
 
