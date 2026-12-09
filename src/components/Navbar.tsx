@@ -140,14 +140,6 @@ export default function Navbar(props: NavbarProps) {
               })}
             </div>
           </div>
-          <div className="border-t border-[#222222] pt-2">
-            <a
-              href={"mailto:" + candidateProfileData.publicContactEmail}
-              className="text-[#ededed] hover:underline"
-            >
-              EMAIL: {candidateProfileData.publicContactEmail}
-            </a>
-          </div>
         </div>
       </div>
     );
@@ -248,12 +240,6 @@ export default function Navbar(props: NavbarProps) {
               );
             })}
           </div>
-          <a
-            href={"mailto:" + candidateProfileData.publicContactEmail}
-            className="px-2.5 py-1 text-xs border border-[#333333] text-[#ededed] hover:border-[#ededed] hover:bg-[#121212] transition-colors"
-          >
-            [ EMAIL ]
-          </a>
         </div>
 
         <div className="hidden md:flex lg:hidden items-center gap-2 font-mono">
@@ -275,12 +261,6 @@ export default function Navbar(props: NavbarProps) {
               );
             })}
           </div>
-          <a
-            href={"mailto:" + candidateProfileData.publicContactEmail}
-            className="px-2.5 py-1 text-xs border border-[#333333] text-[#ededed] hover:border-[#ededed] hover:bg-[#121212] transition-colors"
-          >
-            [ EMAIL ]
-          </a>
         </div>
 
         <div className="md:hidden flex items-center">

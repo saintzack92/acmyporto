@@ -21,13 +21,6 @@ export default function Footer() {
           </div>
 
           <div className="flex items-center space-x-3 text-[11px]">
-            <a
-              href={"mailto:" + candidateProfileData.publicContactEmail}
-              className="text-[#ededed] hover:underline"
-            >
-              {candidateProfileData.publicContactEmail}
-            </a>
-            <span className="text-[#333333]">/</span>
             <span>BASE: {candidateProfileData.geographicLocation}</span>
           </div>
         </div>

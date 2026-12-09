@@ -97,13 +97,9 @@ export default function HeroSection(props: HeroSectionProps) {
             </div>
 
             <div className="p-4">
-              <div className="text-[10px] text-[#888888] uppercase tracking-wider">04 // REACH ENDPOINT</div>
-              <div className="mt-1 text-sm font-semibold text-[#ededed]">
-                <a href={"mailto:" + candidateProfileData.publicContactEmail} className="hover:underline">
-                  {candidateProfileData.publicContactEmail}
-                </a>
-              </div>
-              <div className="mt-0.5 text-[11px] text-[#888888]">Base: {candidateProfileData.geographicLocation}</div>
+              <div className="text-[10px] text-[#888888] uppercase tracking-wider">04 // AVAILABILITY &amp; REGION</div>
+              <div className="mt-1 text-sm font-semibold text-[#ededed]">{candidateProfileData.geographicLocation}</div>
+              <div className="mt-0.5 text-[11px] text-[#888888]">Global Remote (UTC+7)</div>
             </div>
           </div>
         </div>

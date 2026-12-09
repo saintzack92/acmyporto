@@ -13,7 +13,6 @@ export const candidateProfileData = {
   professionalTitle: "Senior QA & Test Automation Architect // Full-Stack Systems Engineer",
   systemRevision: "PUBLIC-PORTFOLIO",
   geographicLocation: "Indonesia · Remote",
-  publicContactEmail: "abdullah.chaniago92@gmail.com",
   professionalBioSummary:
     "Test automation architect with 7+ years building quality infrastructure and distributed CI/CD execution for enterprise web and mobile platforms. Architected dynamic, capacity-aware parallel test execution engines across 8 mobile applications and 1 central web portal, reducing regression duration by up to 90%. Full-stack engineer designing high-concurrency educational systems with NestJS and Next.js, specializing in transactional integrity and hardware integration.",
 };
